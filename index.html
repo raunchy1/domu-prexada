@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Domu Prexada · B&amp;B e casa vacanze con piscina · Maracalagonis, Sardegna</title>
-<meta name="description" content="Domu Prexada, «la casa felice» in sardo: B&amp;B e casa vacanze fino a 14 persone con piscina e giardino di 3.000 m², a Maracalagonis, 30 minuti da Cagliari.">
+<meta name="description" content="Domu Prexada: B&amp;B, casa vacanze e ritiri fino a 16 persone con piscina e giardino di 3.000 m², a Maracalagonis, 30 minuti da Cagliari. Il lusso: lo spazio.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#4C6F50">
 <link rel="icon" href="img/favicon.png">
@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#prenota">Vai alla prenotazione</a>
@@ -28,7 +28,9 @@
       <a href="#camere">Camere B&amp;B</a>
       <a href="#casa">Casa intera</a>
       <a href="#esperienze">Esperienze</a>
+      <a href="#ritiri">Ritiri</a>
       <a href="#dove">Dove siamo</a>
+      <a href="#chi-siamo">Chi siamo</a>
     </nav>
     <a class="btn btn--sm top__book" href="#prenota">Prenota</a>
     <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
@@ -38,14 +40,21 @@
 <main>
   <!-- HERO + PRENOTAZIONE IN PRIMA POSIZIONE -->
   <section class="hero" aria-label="Benvenuti">
-    <picture>
-      <source media="(max-width: 640px)" srcset="img/hero-phone-480.webp 480w, img/hero-phone-640.webp 640w" sizes="100vw">
-      <img class="hero__img" src="img/gal1-0-1200.webp" width="1200" height="800" alt="La casa bianca di Domu Prexada con la piscina e il giardino" fetchpriority="high">
-    </picture>
+    <div class="hero__slides" id="hero-slides">
+      <img class="hero__img is-active" src="img/gal1-0-1200.webp" width="1200" height="800" alt="La casa bianca di Domu Prexada con la piscina e il giardino" fetchpriority="high">
+      <img class="hero__img" src="img/gal1-1-1200.webp" width="1200" height="800" alt="La terrazza ombreggiata con le vele e il barbecue" loading="lazy">
+      <img class="hero__img" src="img/gal1-4-1200.webp" width="1200" height="800" alt="Lettini in giardino all'ombra degli alberi" loading="lazy">
+      <img class="hero__img" src="img/gal1-3-1200.webp" width="1200" height="800" alt="Poltrone in legno sulla terrazza vicino alla piscina" loading="lazy">
+    </div>
     <div class="hero__text">
-      <p class="hero__kicker">B&amp;B · Casa vacanze · Ritiri</p>
-      <h1>la casa felice</h1>
-      <p class="hero__sub">Una casa di campagna con piscina, a 30 minuti da Cagliari</p>
+      <p class="hero__kicker">B&amp;B · Casa Vacanze · Ritiri</p>
+      <h1>il lusso: Lo spazio</h1>
+      <p class="hero__sub">Villa in campagna con piscina per 16 persone, a 30 minuti da Cagliari</p>
+    </div>
+    <div class="hero__ctrl">
+      <button class="hero__arrow" id="hero-prev" aria-label="Foto precedente">‹</button>
+      <div class="hero__dots" id="hero-dots" role="tablist" aria-label="Scegli la foto"></div>
+      <button class="hero__arrow" id="hero-next" aria-label="Foto successiva">›</button>
     </div>
   </section>
 
@@ -70,11 +79,12 @@
     </form>
   </section>
 
-  <!-- DUE MODI DI SOGGIORNARE -->
+  <!-- TRE MODI DI SOGGIORNARE -->
   <section class="section" id="soggiorni" aria-labelledby="sogg-title">
     <div class="wrap">
       <p class="eyebrow">Come soggiornare</p>
-      <h2 class="script" id="sogg-title">Due modi di stare da noi</h2>
+      <h2 class="script" id="sogg-title">3 modi per vivere le stagioni di Domu Prexada</h2>
+      <p class="intro">Casa vacanza in <strong>luglio e agosto</strong> · una camera di B&amp;B in <strong>aprile, maggio, giugno, settembre e ottobre</strong> · un ritiro <strong>tutto l'anno</strong>.</p>
       <div class="ways">
         <a class="way" href="#camere">
           <img src="img/g-c4-0-800.webp" width="800" height="533" loading="lazy" alt="Camera del B&amp;B con letto matrimoniale">
@@ -88,8 +98,16 @@
           <img src="img/gal1-1-800.webp" width="800" height="533" loading="lazy" alt="Terrazza ombreggiata della casa con tavolo e sedie">
           <div class="way__body">
             <h3>Tutta la casa</h3>
-            <p>Villa di 400 m² fino a 14 persone: cinque camere, grande cucina, salone di 90 m², piscina e giardino solo per voi.</p>
+            <p>Villa di 400 m² fino a 16 persone: sei camere, grande cucina, salone di 90 m², piscina e giardino solo per voi.</p>
             <span class="link">Vedi la casa →</span>
+          </div>
+        </a>
+        <a class="way" href="#ritiri">
+          <img src="img/retreat-1067.webp" width="1067" height="711" loading="lazy" alt="Il grande salone luminoso della casa">
+          <div class="way__body">
+            <h3>Ritiri, corsi ed eventi</h3>
+            <p>Un luogo dove le persone possano incontrarsi, condividere esperienze, esplorare nuove pratiche e ritrovare il proprio benessere, nel cuore della natura sarda. Il salone, la cucina e l'arena davanti alla piscina per yoga, workshop, concerti e team building.</p>
+            <span class="link">Scopri i ritiri →</span>
           </div>
         </a>
       </div>
@@ -100,15 +118,16 @@
   <section class="section section--linen story" aria-labelledby="story-title">
     <div class="wrap story__grid">
       <figure class="story__img">
-        <img src="img/story.webp" width="800" height="1000" loading="lazy" alt="La grande cucina con l'isola centrale in legno">
+        <img src="img/gal1-9-1200.webp" width="1200" height="800" loading="lazy" alt="La grande cucina con l'isola centrale in legno">
       </figure>
       <div class="story__text">
         <p class="eyebrow">Domu Prexada, dal 2019</p>
         <h2 class="script" id="story-title">Benvenuti a casa</h2>
         <p class="lead">«Domu Prexada» in sardo vuol dire <em>la casa felice</em>.</p>
-        <p>È la casa di campagna che Geraldine ha aperto agli ospiti nel 2019, nel cuore dei Monti dei Sette Fratelli. Chi vuole stare insieme si ritrova in cucina, attorno all'isola centrale. Chi cerca silenzio ha la sua camera, il suo bagno e la sua terrazza.</p>
-        <p>Quasi tutti i mobili vengono dai mercatini o sono fatti a mano, secondo le tre R: riciclare, riutilizzare, ridurre. Non c'è la TV: c'è il giardino, il canto degli uccelli e un grande barbecue.</p>
-        <p class="sign">Geraldine</p>
+        <p>Nel cuore dei Monti dei Sette Fratelli, questa casa accogliente è perfetta per un gruppo numeroso: chi vuole stare insieme lo fa in cucina, attorno all'isola centrale. Chi cerca silenzio ha la sua camera, il suo bagno e la sua terrazza.</p>
+        <p>Quasi tutti i mobili vengono dai mercatini o sono fatti a mano, secondo le tre R: riciclare, riutilizzare, ridurre.</p>
+        <p>Non c'è la TV: c'è il giardino, il canto degli uccelli e un grande barbecue.</p>
+        <p class="sign">Il lusso: lo spazio</p>
       </div>
     </div>
   </section>
@@ -128,7 +147,7 @@
           </button>
           <h3>Camera familiare deluxe</h3>
           <p class="room__facts">17 m² · matrimoniale + singolo · terrazza a est</p>
-          <p>Ispirazione mediterranea, tessuti indiani e africani, il blu dominante. Bagno di 6 m² con doccia idromassaggio.</p>
+          <p>Ispirazione mediterranea, tessuti indiani e africani, il blu dominante. Bagno di 6 m² con doccia.</p>
           <div class="room__cta"><button class="link" data-gallery="c1">Tutte le foto</button><a class="link" href="#prenota">Prenota →</a></div>
         </article>
         <article class="room">
@@ -186,15 +205,17 @@
       <div class="casa__text">
         <p class="eyebrow">Casa vacanze</p>
         <h2 class="script" id="casa-title">Tutta la casa per voi</h2>
-        <p class="lead">400 m² per la famiglia e gli amici, fino a 14 persone.</p>
-        <p>Una grande cucina attrezzata per cucinare insieme, con l'isola centrale. Un salone di 90 m². Attorno alla casa, le camere con bagno privato: essere insieme e indipendenti, il vero lusso dello spazio.</p>
-        <p>Fuori: piscina di 11 × 5 m, due terrazze ombreggiate con tavolo e divani, amaca e un grande barbecue. In giardino vivono tre gatti: autonomi per il cibo, non per le coccole.</p>
+        <p class="lead">400 m² per la famiglia e gli amici, fino a 16 persone.</p>
+        <p>Una grande cucina attrezzata per cucinare insieme, con l'isola centrale come centro conviviale. Un salone di 90 m² per stare insieme anche quando fuori piove.</p>
+        <p>Fuori: piscina di 11 × 5 m, tre terrazze ombreggiate con tavolo e divani, amaca e un grande barbecue per le serate in giardino. In giardino vivono tre gatti: autonomi per il cibo, non per le coccole.</p>
         <ul class="beds">
           <li><span>Camera 1</span>matrimoniale + singolo · bagno privato</li>
           <li><span>Camera 2</span>matrimoniale · bagno privato</li>
           <li><span>Camera 3</span>matrimoniale · bagno privato</li>
           <li><span>Camera 4</span>matrimoniale + 2 singoli · bagno privato</li>
-          <li><span>Camera 5</span>matrimoniale + singolo · bagno condiviso</li>
+          <li><span>Camera 5</span>matrimoniale + singolo · bagno della casa</li>
+          <li><span>Camera 6</span>2 singoli · bagno della casa</li>
+          <li><span>Bimbi</span>2 lettini per bimbi possono essere aggiunti</li>
         </ul>
         <div class="row">
           <a class="btn" href="#prenota">Verifica le date</a>
@@ -203,35 +224,87 @@
       </div>
       <div class="casa__photos">
         <img src="img/casa-tall-800.webp" width="800" height="1000" loading="lazy" alt="Lettini in giardino all'ombra degli alberi">
-        <img src="img/gal1-9-800.webp" width="800" height="533" loading="lazy" alt="La cucina con l'isola centrale">
+        <img src="img/gal1-6-800.webp" width="800" height="533" loading="lazy" alt="La doccia in giardino tra le piante">
         <img src="img/gal1-3-800.webp" width="800" height="533" loading="lazy" alt="Terrazza con divani in legno">
       </div>
     </div>
   </section>
 
-  <!-- ESPERIENZE ED EVENTI -->
+  <!-- ESPERIENZE -->
   <section class="section" id="esperienze" aria-labelledby="exp-title">
     <div class="wrap">
-      <p class="eyebrow">Esperienze ed eventi</p>
+      <p class="eyebrow">Esperienze</p>
       <h2 class="script" id="exp-title">Vivere la Sardegna</h2>
-      <div class="exp">
-        <article>
-          <img src="img/gal3-4-800.webp" width="800" height="533" loading="lazy" alt="Tramonto in barca a vela">
-          <h3>In barca a vela</h3>
-          <p>Uscite con Andrea di <a href="https://www.solejasail.com/" target="_blank" rel="noopener">Soleja Sail</a>, da Marina di Capitana.</p>
+      <p class="lead">Scopri la Sardegna attraverso esperienze autentiche</p>
+      <p class="intro">La Sardegna è molto più delle sue spiagge! Saremo felici di aiutarvi a organizzare il vostro soggiorno e a farvi scoprire l'isola in un altro modo. Collaboriamo con professionisti e operatori locali per offrirvi esperienze autentiche, da vivere individualmente o in gruppo, durante il vostro soggiorno.</p>
+      <img class="exp__photo" src="img/events-1067.webp" width="1067" height="711" loading="lazy" alt="Poltrone in legno sulla terrazza vicino alla piscina">
+      <div class="exp-cats">
+        <article class="exp-cat">
+          <h3>Natura, sport e scoperta del territorio</h3>
+          <ul>
+            <li>Gite in barca a vela, per gruppi fino a 9 persone — <a href="https://solejasail.com" target="_blank" rel="noopener">Soleja Sail</a></li>
+            <li>Escursioni in bicicletta con guida</li>
+            <li>Escursioni e passeggiate nella natura</li>
+            <li>Visite archeologiche arricchite da esperienze sensoriali e percorsi di esplorazione</li>
+            <li>Esperienze di turismo lento e sostenibile</li>
+          </ul>
         </article>
-        <article>
-          <img src="img/gal3-3-800.webp" width="800" height="533" loading="lazy" alt="Due ospiti in e-bike tra le rocce">
-          <h3>In e-bike</h3>
-          <p>Bici elettriche a noleggio, con o senza guida, nel Parco dei Sette Fratelli.</p>
+        <article class="exp-cat">
+          <h3>Benessere e riconnessione in loco</h3>
+          <ul>
+            <li>Massaggi e trattamenti corporei: Shiatsu, Ayurveda e riflessologia plantare</li>
+            <li>Sessioni di breathwork e pratiche di consapevolezza</li>
+            <li>Bagni sonori e sessioni di vibrazioni sonore</li>
+            <li>Esperienze immersive di bagno sonoro in piscina</li>
+          </ul>
         </article>
-        <article>
-          <img src="img/retreat-1067.webp" width="1067" height="711" loading="lazy" alt="Il grande salone luminoso della casa">
-          <h3>Ritiri, corsi ed eventi</h3>
-          <p>Il salone, la cucina e l'arena davanti alla piscina per yoga, workshop, concerti e team building.</p>
+        <article class="exp-cat">
+          <h3>Cultura, gusto e convivialità in loco</h3>
+          <ul>
+            <li>Laboratori di cucina sarda e corsi di cucina</li>
+            <li>Esperienze gastronomiche con chef a domicilio</li>
+            <li>Servizi di catering e cene private</li>
+          </ul>
+        </article>
+        <article class="exp-cat">
+          <h3>Servizi per il vostro soggiorno</h3>
+          <ul>
+            <li>Transfer da e per l'aeroporto</li>
+            <li>Noleggio auto</li>
+            <li>Informazioni turistiche e consigli personalizzati</li>
+            <li>Aiuto nell'organizzazione di escursioni e attività</li>
+          </ul>
         </article>
       </div>
-      <p class="center"><a class="btn btn--ghost" href="mailto:Domuprexada@gmail.com?subject=Evento%20o%20ritiro%20a%20Domu%20Prexada">Raccontaci il tuo progetto</a></p>
+      <p class="exp__close">Che siate alla ricerca di avventura, relax, scoperta culturale o momenti di condivisione, saremo felici di accompagnarvi nella creazione di un soggiorno su misura. Raccontateci cosa vi piacerebbe vivere: vi aiuteremo a trasformare le vostre idee in esperienze speciali.</p>
+      <p class="center"><a class="btn btn--ghost" href="https://wa.me/393426022719?text=Buongiorno%20Geraldine%2C%20vorrei%20organizzare%20un%27esperienza%20durante%20il%20soggiorno%20a%20Domu%20Prexada." target="_blank" rel="noopener">Raccontaci cosa vorresti vivere</a></p>
+    </div>
+  </section>
+
+  <!-- RITIRI, CORSI ED EVENTI -->
+  <section class="section section--linen" id="ritiri" aria-labelledby="ritiri-title">
+    <div class="wrap story__grid">
+      <div class="story__text">
+        <p class="eyebrow">Domu Prexada · Ritiri, corsi ed eventi</p>
+        <h2 class="script" id="ritiri-title">Lo spazio per il tuo prossimo ritiro</h2>
+        <p>Ritrovare l'equilibrio, riconnettersi con la natura e condividere esperienze. Domu Prexada è il luogo ideale per organizzare ritiri, workshop, corsi, seminari, incontri di gruppo ed eventi aziendali in un ambiente accogliente e immerso nella natura.</p>
+        <p>Immersa nella tranquillità della campagna, la casa offre spazi interni ed esterni versatili per pratiche di yoga, meditazione, danza, movimento, benessere, formazione, team building e momenti di condivisione.</p>
+        <p>Che tu sia un insegnante, un facilitatore, un organizzatore o un'azienda, potrai creare un'esperienza autentica e personalizzata, lontano dal ritmo frenetico della vita quotidiana.</p>
+        <p>Domu Prexada non è un centro olistico standardizzato né una location impersonale: è una casa privata, accogliente e ricca di carattere, dove sentirsi come a casa pur vivendo un'esperienza speciale.</p>
+        <p class="lead">Condividi con noi il tuo progetto: saremo felici di conoscerti e di contribuire a realizzarlo!</p>
+        <ul class="equip">
+          <li>Spazio attrezzato con tappeto di gomma di 40 m² amovibile per danza, movimento corporeo e yoga</li>
+          <li>12 materassi per bagno sonoro e pratiche di rilassamento profondo</li>
+          <li>10 tappetini yoga</li>
+          <li>Cuscini e coperte</li>
+        </ul>
+        <div class="row">
+          <a class="btn" href="mailto:Domuprexada@gmail.com?subject=Evento%20o%20ritiro%20a%20Domu%20Prexada">Raccontaci il tuo progetto</a>
+        </div>
+      </div>
+      <figure class="story__img">
+        <img src="img/retreat-1067.webp" width="1067" height="711" loading="lazy" alt="Il grande salone con travi in legno, amaca e cuscini per le pratiche">
+      </figure>
     </div>
   </section>
 
@@ -251,21 +324,46 @@
 
   <!-- DOVE SIAMO -->
   <section class="section" id="dove" aria-labelledby="dove-title">
-    <div class="wrap dove">
-      <div>
-        <p class="eyebrow">Dove siamo</p>
-        <h2 class="script" id="dove-title">Maracalagonis</h2>
-        <p class="lead">Via della Beccaccia 9, 09040 Maracalagonis (CA)</p>
-        <p>Nel verde dei Monti dei Sette Fratelli, a mezz'ora da Cagliari e dall'aeroporto, vicino alle spiagge di Costa Rei e Villasimius.</p>
-        <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+della+Beccaccia+9%2C+09040+Maracalagonis+CA%2C+Italia" target="_blank" rel="noopener">Indicazioni stradali</a>
+    <div class="wrap">
+      <div class="dove">
+        <div>
+          <p class="eyebrow">Dove siamo</p>
+          <h2 class="script" id="dove-title">Maracalagonis</h2>
+          <p class="lead">Via della Beccaccia 9, 09040 Maracalagonis (CA) · Sud Est Sardegna</p>
+          <p>Nel verde dei Monti dei Sette Fratelli, a mezz'ora da Cagliari e dall'aeroporto, vicino alle spiagge di Costa Rei e Villasimius.</p>
+          <div class="row">
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Via+della+Beccaccia+9%2C+09040+Maracalagonis+CA%2C+Italia" target="_blank" rel="noopener">Indicazioni stradali</a>
+            <a class="btn btn--ghost" href="https://goo.gl/maps/1JApMtUnoQtHT4976" target="_blank" rel="noopener">Domu Prexada tips</a>
+          </div>
+        </div>
+        <ul class="dist">
+          <li><span>Cascata di San Pietro Paradiso</span><b>4 km</b></li>
+          <li><span>Tomba dei giganti Is Concias</span><b>5 km</b></li>
+          <li><span>Parco dei Sette Fratelli</span><b>12 km</b></li>
+          <li><span>Cagliari e aeroporto</span><b>30 min</b></li>
+          <li><span>Costa Rei e Villasimius</span><b>20–40 min</b></li>
+        </ul>
       </div>
-      <ul class="dist">
-        <li><span>Cascata di San Pietro Paradiso</span><b>4 km</b></li>
-        <li><span>Tomba dei giganti Is Concias</span><b>5 km</b></li>
-        <li><span>Parco dei Sette Fratelli</span><b>12 km</b></li>
-        <li><span>Cagliari e aeroporto</span><b>30 min</b></li>
-        <li><span>Costa Rei e Villasimius</span><b>20–40 min</b></li>
-      </ul>
+      <iframe class="map" title="Mappa: Domu Prexada a Maracalagonis, Sardegna" src="https://www.openstreetmap.org/export/embed.html?bbox=9.1900%2C39.2400%2C9.3100%2C39.3400&amp;layer=mapnik&amp;marker=39.2900%2C9.2500" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- CHI SIAMO -->
+  <section class="section section--linen" id="chi-siamo" aria-labelledby="chi-title">
+    <div class="wrap story__grid">
+      <figure class="story__img">
+        <img src="img/visit-800.webp" width="800" height="800" loading="lazy" alt="La terrazza di Domu Prexada con poltrone in legno e vele ombreggianti">
+      </figure>
+      <div class="story__text">
+        <p class="eyebrow">Chi siamo</p>
+        <h2 class="script" id="chi-title">La nostra storia e la nostra filosofia</h2>
+        <p>Sono Géraldine, un'ex parigina arrivata in Sardegna per una vacanza nel 2011… e non sono più tornata in Francia.</p>
+        <p>Nel 2019 ho acquistato questa casa e l'ho trasformata in un luogo accogliente e conviviale, non solo per me e la mia famiglia, ma anche per accogliere ospiti provenienti da tutto il mondo.</p>
+        <p>Credo in un modo di viaggiare più consapevole e sostenibile, in armonia con la natura e rispettoso dell'ambiente.</p>
+        <p>La casa utilizza pannelli fotovoltaici, un impianto solare termico e pompe di calore per ridurre i consumi energetici e l'impatto ambientale.</p>
+        <p>Domu Prexada è un luogo di incontro, condivisione e natura, dove ritrovare il piacere delle cose semplici, del tempo condiviso e della bellezza autentica della Sardegna.</p>
+        <p class="sign">Géraldine</p>
+      </div>
     </div>
   </section>
 
@@ -318,6 +416,6 @@
   <p class="lb__count" id="lb-count"></p>
 </div>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>

@@ -79,6 +79,41 @@
   lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
   lb.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) step(dx < 0 ? 1 : -1); x0 = null; });
 
+  // ---- carosello foto principale (hero)
+  const slides = document.querySelectorAll('#hero-slides .hero__img');
+  const dotsBox = document.getElementById('hero-dots');
+  if (slides.length > 1 && dotsBox) {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let cur = 0, timer = null, paused = false;
+    const dots = Array.from(slides, (_, i) => {
+      const b = document.createElement('button');
+      b.className = 'hero__dot' + (i === 0 ? ' is-active' : '');
+      b.setAttribute('aria-label', `Mostra la foto ${i + 1} di ${slides.length}`);
+      b.addEventListener('click', () => { go(i); restart(); });
+      dotsBox.appendChild(b);
+      return b;
+    });
+    const go = i => {
+      cur = (i + slides.length) % slides.length;
+      slides.forEach((s, j) => s.classList.toggle('is-active', j === cur));
+      dots.forEach((d, j) => d.classList.toggle('is-active', j === cur));
+    };
+    const stop = () => { if (timer) { clearInterval(timer); timer = null; } };
+    const start = () => { stop(); if (!reduced && !paused && !document.hidden) timer = setInterval(() => go(cur + 1), 5000); };
+    const restart = () => start();
+    document.getElementById('hero-prev').addEventListener('click', () => { go(cur - 1); restart(); });
+    document.getElementById('hero-next').addEventListener('click', () => { go(cur + 1); restart(); });
+    const hero = document.querySelector('.hero');
+    hero.addEventListener('mouseenter', () => { paused = true; stop(); });
+    hero.addEventListener('mouseleave', () => { paused = false; start(); });
+    hero.addEventListener('focusin', () => { paused = true; stop(); });
+    hero.addEventListener('focusout', () => { paused = false; start(); });
+    hero.addEventListener('touchstart', () => { paused = true; stop(); }, { passive: true });
+    hero.addEventListener('touchend', () => { paused = false; start(); }, { passive: true });
+    document.addEventListener('visibilitychange', start);
+    start();
+  }
+
   // ---- comparsa morbida delle sezioni
   if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
     const els = document.querySelectorAll('.section .wrap > *, .band__text, .final__in');
